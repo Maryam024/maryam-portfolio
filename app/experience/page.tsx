@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Experience",
-  description: "AI/ML internship, independent engineering work, and research experience.",
+  description: "Machine learning internship and research experience.",
 };
 
 export default function ExperiencePage() {
@@ -15,8 +15,8 @@ export default function ExperiencePage() {
     <>
       <PageHeader
         kicker="Experience"
-        title="Built by shipping, not just studying"
-        description="An AI/ML internship at NCAI, six independent projects, and two published research papers."
+        title="Experience"
+        description="Machine learning in healthcare: industry work at Medcare MSO and research at NCAI."
       />
 
       <section className="shell pb-16">

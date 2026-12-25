@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/section-heading";
 import { Reveal } from "@/components/reveal";
 import { skills } from "@/lib/data";
 import type { SkillCategory } from "@/lib/types";
-import { BrainCircuit, Layers, Smartphone, Database, Wrench } from "lucide-react";
+import { BrainCircuit, Briefcase, Layers, Smartphone, Database, Wrench } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Skills",
@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 
 const categoryOrder: SkillCategory[] = [
   "AI & Machine Learning",
+  "Healthcare RCM",
   "Full Stack",
   "Mobile",
   "Databases",
@@ -20,6 +21,7 @@ const categoryOrder: SkillCategory[] = [
 
 const categoryBlurb: Record<SkillCategory, string> = {
   "AI & Machine Learning": "Deep learning, NLP, retrieval-augmented VLMs, and computer vision.",
+  "Healthcare RCM": "Domain knowledge of the medical revenue cycle.",
   "Full Stack": "Languages, frontend, and backend — building the whole surface of a product.",
   Mobile: "Native Android development, from custom Views to Firebase-backed profiles.",
   Databases: "Relational, document, and graph data layers.",
@@ -28,6 +30,7 @@ const categoryBlurb: Record<SkillCategory, string> = {
 
 const categoryIcons: Record<SkillCategory, React.ComponentType<{ className?: string }>> = {
   "AI & Machine Learning": BrainCircuit,
+  "Healthcare RCM": Briefcase,
   "Full Stack": Layers,
   Mobile: Smartphone,
   Databases: Database,
@@ -40,7 +43,7 @@ export default function SkillsPage() {
       <PageHeader
         kicker="Skills"
         title="Tools I actually use, grouped by how I use them"
-        description="Five categories, not a tag cloud."
+        description="Machine learning first, backed by healthcare domain knowledge and software engineering."
       />
 
       <section className="shell pb-28">

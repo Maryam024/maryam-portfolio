@@ -68,17 +68,15 @@ export function Hero() {
 
           <Fade delay={0.08}>
             <h1 className="text-[clamp(2.2rem,4.4vw,3.75rem)] font-semibold leading-[1.02] tracking-[-0.03em] text-ink">
-              Building systems
+              AI that holds up
               <br />
-              that solve real problems.
+              to real evidence.
             </h1>
           </Fade>
 
           <Fade delay={0.16}>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-dim">
-              I&apos;m {site.name.split(" ")[0]}, a Computer Science student passionate about
-              building AI-powered and full-stack software that solves real-world problems—from
-              intelligent web applications to trustworthy machine learning systems.
+              I&apos;m {site.name.split(" ")[0]}, and I build and evaluate AI systems across reliable AI, computer vision and healthcare. Currently a Machine Learning Engineer Intern at Medcare MSO.
             </p>
           </Fade>
 
@@ -125,11 +123,11 @@ export function Hero() {
         </div>
 
         <Fade delay={0.2} className="relative hidden lg:block">
-          <div className="glass-strong relative mx-auto aspect-[4/3] w-full max-w-sm overflow-hidden rounded-[2rem] border border-line-strong shadow-panel">
+          <div className="glass-strong relative mx-auto aspect-[4/3] w-full max-w-lg overflow-hidden rounded-[2rem] border border-line-strong shadow-panel">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/hero/ai-network.svg"
-              alt="Abstract visualization of interconnected AI nodes and data pathways"
+              alt="Illustration of pose monitoring, image segmentation and retrieval"
               className="h-full w-full object-cover"
             />
           </div>

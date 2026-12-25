@@ -34,7 +34,7 @@ const sidebarSections = [
   { id: "certifications", label: "Certifications" },
 ];
 
-const skillCategoryOrder = ["AI & Machine Learning", "Full Stack", "Mobile", "Databases", "Tools"] as const;
+const skillCategoryOrder = ["AI & Machine Learning", "Healthcare RCM", "Full Stack", "Mobile", "Databases", "Tools"] as const;
 
 function typeIcon(type: string) {
   if (type === "Research") return <FlaskConical className="h-5 w-5" />;
@@ -125,13 +125,7 @@ export default function AboutPage() {
 
         <Reveal delay={0.1}>
           <p className="max-w-2xl text-lg leading-relaxed text-ink-dim">
-            I&apos;m a Computer Science undergraduate at the University of Engineering and
-            Technology (UET), Lahore, with a strong interest in AI, machine learning, and
-            full-stack engineering. My work combines AI research with software development,
-            spanning computer vision, natural language processing, retrieval-augmented generation
-            (RAG), and modern web technologies. I enjoy designing reliable systems, exploring
-            emerging AI techniques, and building software that bridges research with practical
-            applications.
+            The question I keep returning to is whether an AI system can be trusted once it leaves a clean test set. At NCAI that meant studying LLM hallucination and testing how far melanoma segmentation gets with very few labels. At Medcare MSO it means automating parts of the revenue cycle, where billing, coding and AR knowledge matters as much as the model. With SafeSight I am working on a harder version: helping caregivers notice problems while respecting a resident&apos;s privacy. I like problems where I can build the system, measure it and say plainly where it fails.
           </p>
         </Reveal>
 
@@ -142,9 +136,7 @@ export default function AboutPage() {
               <p className="text-sm font-medium">Current Focus</p>
             </div>
             <p className="text-sm leading-relaxed text-ink-dim">
-              Expanding my expertise in AI engineering, agentic AI, and scalable full-stack
-              development while contributing to applied AI research and building thoughtful,
-              reliable software with real-world value.
+              Building SafeSight and RCM automation, and looking for international machine learning internships and research opportunities.
             </p>
           </div>
         </Reveal>

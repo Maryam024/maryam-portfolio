@@ -16,8 +16,8 @@ export default function ProjectsPage() {
     <>
       <PageHeader
         kicker="Projects"
-        title="Built to be shipped, not just demoed"
-        description="Six projects, each with real auth, data models, and the unglamorous parts most course work skips."
+        title="Projects"
+        description="Research and engineering work first, followed by other software I have built."
       />
       <section className="shell -mt-8 mb-4 flex justify-start pb-4">
         <Link href="/gallery" className={cn(buttonVariants({ variant: "outline", size: "sm" }))}>

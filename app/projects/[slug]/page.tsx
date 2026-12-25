@@ -209,6 +209,7 @@ export default async function ProjectDetailPage({
               </Reveal>
             )}
 
+            {project.challenges.length > 0 && (
             <Reveal>
               <h2 className="flex items-center gap-2 text-xl font-semibold text-ink">
                 <Lightbulb className="h-5 w-5 text-mint" /> Challenges &amp; how I solved them
@@ -222,7 +223,9 @@ export default async function ProjectDetailPage({
                 ))}
               </div>
             </Reveal>
+            )}
 
+            {project.lessons.length > 0 && (
             <Reveal>
               <h2 className="text-xl font-semibold text-ink">Lessons learned</h2>
               <ul className="mt-5 space-y-3">
@@ -234,6 +237,7 @@ export default async function ProjectDetailPage({
                 ))}
               </ul>
             </Reveal>
+            )}
           </div>
 
           <div className="lg:sticky lg:top-28 lg:self-start">

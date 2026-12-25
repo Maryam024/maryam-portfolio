@@ -5,6 +5,8 @@ import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Reveal } from "@/components/reveal";
 import { ResearchPipelineDiagram } from "@/components/research-pipeline-diagram";
+import { MelanomaPipelineDiagram } from "@/components/melanoma-pipeline-diagram";
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 export function ResearchSpotlight() {
@@ -62,11 +64,24 @@ export function ResearchSpotlight() {
               </div>
 
               <div className="relative flex min-h-[320px] items-center justify-center border-t border-line p-8 lg:border-l lg:border-t-0">
-                <ResearchPipelineDiagram />
+                <MelanomaPipelineDiagram />
               </div>
             </div>
           </div>
         </Reveal>
+  <div className="mt-20 grid gap-8 lg:grid-cols-2">
+          <Link href="/projects/safesight" className="rounded-2xl border border-line p-8 hover:border-signal/40">
+            <h2 className="text-xl font-semibold text-ink">Current project: SafeSight</h2>
+            <p className="mt-3 text-sm text-ink-dim">A care monitoring prototype with posture classification, rule-based fall detection and caregiver alerts. Routine learning is next.</p>
+            <Image src="/images/blog/pose.jpg" alt="Pose skeleton drawn over a person walking" width={1000} height={680} className="mt-6 h-auto w-full rounded-xl" />
+          </Link>
+          <div className="rounded-2xl border border-line p-8">
+            <h2 className="text-xl font-semibold text-ink">MedInsight: VQA-RAD evaluation pipeline</h2>
+            <p className="mt-3 mb-6 text-sm text-ink-dim">Compares BLIP-2 with and without retrieved radiology evidence.</p>
+            <ResearchPipelineDiagram />
+            <Link href="/research#medinsight" className="mt-6 inline-block text-sm text-signal-soft underline">Read the MedInsight case study</Link>
+          </div>
+        </div>
       </div>
     </section>
   );

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Clock } from "lucide-react";
+import { Clock } from "lucide-react";
 import { PageHeader } from "@/components/section-heading";
 import { Reveal } from "@/components/reveal";
 import { Badge } from "@/components/ui/badge";
@@ -18,19 +18,19 @@ export default function BlogPage() {
     <>
       <PageHeader
         kicker="Blog"
-        title="Notes on AI, agents, and building things that hold up"
-        description="Short write-ups where the theory meets a real pipeline."
+        title="Engineering and research notes"
+        description="What I build, what I measure and what I am still figuring out."
       />
 
       <section className="shell pb-28">
-        <div className="mx-auto flex max-w-3xl flex-col gap-10">
+        <div className="grid gap-6 md:grid-cols-3">
           {blogPosts.map((post, i) => (
-            <Reveal key={post.slug} delay={i * 0.06}>
+            <Reveal key={post.slug} delay={i * 0.06} className={i === 0 ? "md:col-span-3" : undefined}>
               <Link
                 href={`/blog/${post.slug}`}
-                className="card-hover group grid overflow-hidden rounded-2xl border border-line bg-fg/[0.02] shadow-panel sm:grid-cols-2"
+                className="card-hover group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-fg/[0.02] shadow-panel"
               >
-                <BlogCover cover={post.cover} className="aspect-[16/9] w-full sm:aspect-auto sm:h-full" />
+                <BlogCover cover={post.cover} className={i === 0 ? "aspect-[16/7] w-full" : "aspect-[16/9] w-full"} />
                 <div className="flex flex-col justify-center p-6">
                   <div className="flex flex-wrap gap-1.5">
                     {post.tags.map((t) => (
@@ -58,13 +58,6 @@ export default function BlogPage() {
             </Reveal>
           ))}
         </div>
-
-        <Reveal delay={0.15}>
-          <div className="mt-14 flex items-center justify-center gap-2 rounded-2xl border border-dashed border-line px-6 py-8 text-center text-sm text-ink-faint">
-            More posts coming soon
-            <ArrowUpRight className="h-3.5 w-3.5" />
-          </div>
-        </Reveal>
       </section>
     </>
   );

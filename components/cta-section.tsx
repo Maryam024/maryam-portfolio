@@ -12,13 +12,12 @@ export function CtaSection() {
         <Reveal className="relative overflow-hidden rounded-[2rem] border border-line-strong bg-gradient-to-br from-signal/15 via-base-surface to-ember/10 px-8 py-16 text-center shadow-panel sm:px-16 sm:py-24">
           <div className="absolute inset-0 bg-dot-grid bg-dots opacity-10" />
           <div className="relative">
-            <p className="kicker mb-4 justify-center">Currently available</p>
+            <p className="kicker mb-4 justify-center">Open to opportunities</p>
             <h2 className="mx-auto max-w-2xl text-display-md font-semibold text-ink">
-              Let&apos;s build something that ships.
+              Let&apos;s work together.
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-ink-dim">
-              I&apos;m looking for full-stack or AI/ML engineering roles and internships where I
-              can keep shipping real, end-to-end products.
+              I&apos;m looking for international machine learning internships and research opportunities, remote or on-site.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
               <Link href="/contact" className={cn(buttonVariants({ variant: "signal", size: "lg" }))}>

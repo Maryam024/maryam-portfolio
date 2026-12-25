@@ -15,14 +15,14 @@ import { site } from "@/lib/data";
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: `${site.name} — Full-Stack Developer & AI/ML Engineer`,
+    default: `${site.name} — AI/ML Engineer & Researcher`,
     template: `%s — ${site.name}`,
   },
   description: site.tagline,
   keywords: [
     "Maryam Zaheer",
-    "Full-Stack Developer",
-    "AI/ML Engineer",
+    "Machine Learning Engineer",
+    "Healthcare AI",
     "Software Engineer Portfolio",
     "React Developer",
     "Next.js Developer",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: site.name }],
   openGraph: {
-    title: `${site.name} — Full-Stack Developer & AI/ML Engineer`,
+    title: `${site.name} — Machine Learning Engineer`,
     description: site.tagline,
     url: site.domain,
     siteName: site.name,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — Full-Stack Developer & AI/ML Engineer`,
+    title: `${site.name} — Machine Learning Engineer`,
     description: site.tagline,
   },
   robots: {

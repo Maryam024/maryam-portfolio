@@ -11,31 +11,35 @@ import type {
 export const site = {
   name: "Maryam Zaheer",
   initials: "MZ",
-  role: "Full-Stack Developer",
-  subRole: "AI/ML & Computer Vision",
+  role: "AI/ML Engineer & Researcher",
+  subRole: "Reliable AI, Computer Vision & Healthcare AI",
   tagline:
-    "I design and ship full-stack products — from real-time collaboration platforms to computer-vision systems — with the same care for architecture, performance, and detail as the teams I want to join.",
+    "Machine Learning Engineer Intern working on medical revenue cycle automation, with research experience in medical imaging and LLM reliability.",
   shortBio:
-    "Computer Science undergraduate at UET Lahore who builds complete systems, not just features: auth and data models, background workflows, OCR and CV pipelines, and the UI on top of all of it.",
+    "Computer Science undergraduate at UET Lahore, building machine learning systems for healthcare.",
   location: "Lahore, Pakistan",
   university: "University of Engineering and Technology (UET), Lahore",
   email: "maryamzaheer2006@gmail.com",
   github: "https://github.com/Maryam024",
   linkedin: "https://www.linkedin.com/in/maryam-zaheer-b532742a8",
   resumeUrl: "/resume/Maryam-Zaheer-Resume.pdf",
-  domain: "https://maryamzaheer.dev",
+  domain: "https://maryam-portfolio-vert.vercel.app",
 };
 
 export const languages = ["English", "Urdu"];
 
 export const stats = [
-  { label: "Projects shipped", value: 9 },
-  { label: "Years building", value: 3 },
-  { label: "Research papers", value: 2 },
+  { label: "ML internships", value: 2 },
+  { label: "Projects built", value: 9 },
   { label: "CGPA", value: "3.3/4.0" },
+  { label: "Expected graduation", value: "2027" },
 ];
 
 export const skills: Skill[] = [
+  { name: "Revenue Cycle Management (RCM)", category: "Healthcare RCM", level: 4 },
+  { name: "Medical Billing", category: "Healthcare RCM", level: 4 },
+  { name: "Medical Coding", category: "Healthcare RCM", level: 4 },
+  { name: "Accounts Receivable (AR)", category: "Healthcare RCM", level: 4 },
   // Full Stack — languages, frontend, backend
   { name: "JavaScript", category: "Full Stack", level: 5 },
   { name: "TypeScript", category: "Full Stack", level: 4 },
@@ -96,6 +100,7 @@ export const skills: Skill[] = [
 ];
 
 export const projects: Project[] = [
+  {"slug": "safesight", "title": "SafeSight", "tagline": "Privacy-aware behaviour monitoring for nursing-care environments", "description": "Final year project: a privacy-preserving elderly care monitoring prototype with posture and fall detection, caregiver alerts and a dashboard.", "year": "2026–27", "role": "Final Year Project", "status": "In Progress", "cover": "/images/projects/safesight/cover.svg", "images": [{"src": "/images/projects/safesight/cover.svg", "alt": "SafeSight pipeline: video, posture, event API, caregiver alerts"}], "tech": ["Django", "Next.js", "OpenCV", "MediaPipe", "YOLOv8", "WebSockets"], "featured": true, "overview": "SafeSight monitors elderly residents and alerts caregivers while prioritising privacy. The current prototype covers posture classification, rule-based suspected fall detection, resident identification, privacy silhouettes and notifications. Learning each person's routine to recognise and forecast activity is the next research stage, and real-world evaluation is pending.", "features": ["Real-time posture and activity monitoring", "Rule-based suspected fall detection", "Furniture detection and location estimation", "Face recognition (YuNet, SFace) for resident identification", "Privacy-preserving silhouettes", "Caregiver dashboard, event history, Telegram and email alerts", "Planned: personalised routine learning, activity forecasting and anomaly detection"], "architecture": ["Camera feeds a Python monitoring worker", "Django REST API stores events in SQLite", "Next.js dashboard receives updates over WebSockets", "Caregivers are notified by Telegram and email"], "challenges": [], "lessons": [], "githubUrl": "https://github.com/Maryam024/safesight", "architectureNote": "Academic research prototype, not a replacement for professional or clinical care. Limitations: single camera and single resident; detection thresholds need validation; security and deployment work remains."},
   {
     slug: "robustrag",
     title: "RobustRAG",
@@ -677,71 +682,9 @@ export const education: EducationEntry[] = [
   },
 ];
 
-export const experience: ExperienceEntry[] = [
-  {
-    title: "AI/ML Research Intern",
-    organization: "National Center of Artificial Intelligence (NCAI), UET Lahore",
-    duration: "Jun 2026 — Present",
-    location: "Lahore, Pakistan",
-    type: "Internship",
-    points: [
-      "Investigated AI security, LLM hallucination, and reliability through literature review, experimentation, and evaluation of modern AI systems.",
-      "Researched methods for hallucination detection and mitigation in LLM-based applications.",
-      "Currently developing a research study on malignant melanoma detection from H&E-stained histopathological images using deep learning.",
-      "Exploring semi-supervised learning, self-supervised learning, and representation learning to improve medical image analysis with limited labeled data.",
-      "Conducted dataset and literature analysis to identify suitable benchmarks and establish an experimental research pipeline.",
-    ],
-  },
-  {
-    title: "Independent Full-Stack & AI Projects",
-    organization: "Self-directed",
-    duration: "2023 — Present",
-    location: "Lahore, Pakistan",
-    type: "Independent Development",
-    points: [
-      "Designed and shipped 6 independent full-stack and AI/ML projects end-to-end — from data model to deployment-ready build — covering web platforms, an Android app, a research pipeline, and a database engine built from scratch.",
-      "Took every project through the same discipline as production work: architecture decisions up front, incremental builds, and a documented account of trade-offs and lessons for each one.",
-      "Worked across the full stack repeatedly: React/Next.js front ends, Node/Flask/FastAPI backends, MongoDB/PostgreSQL/Supabase data layers, and JWT-based auth.",
-    ],
-  },
-  {
-    title: "Independent Researcher — MedInsight",
-    organization: "Self-directed",
-    duration: "2026",
-    location: "Lahore, Pakistan",
-    type: "Research",
-    points: [
-      "Authored \"MedInsight: Evaluating Retrieval-Augmented Vision-Language Models for Evidence-Grounded Medical Image Understanding,\" DOI-registered on Zenodo.",
-      "Built a CLIP-embedded FAISS retrieval index over ~90K ROCOv2 radiology image-caption pairs and used it to evaluate a BLIP-2 vision-language model with and without retrieved evidence on the VQA-RAD benchmark.",
-      "Ran paired bootstrap significance testing rather than reporting a raw accuracy delta, and reported the result honestly — a consistent but not statistically significant effect — instead of overstating it.",
-    ],
-  },
-  {
-    title: "Undergraduate Researcher",
-    organization: "UET Lahore",
-    duration: "2024 — 2025",
-    location: "Lahore, Pakistan",
-    type: "Research",
-    points: [
-      "Authored an independent research paper \"AI-Based Depression Detection from Social Media Using LSTM Networks,\" DOI-registered on Zenodo.",
-      "Designed the full research pipeline — preprocessing, sequence modeling, evaluation — and documented methodology and findings to publication standard.",
-    ],
-  },
-];
+export const experience: ExperienceEntry[] = [{"title": "Machine Learning Engineer Intern", "organization": "Medcare MSO", "duration": "Oct 2026 — Present", "location": "Lahore, Pakistan", "type": "Internship", "points": ["Automating components of the medical revenue cycle management (RCM) workflow.", "Applying domain knowledge of medical billing, medical coding and accounts receivable (AR) to automation work."]}, {"title": "Machine Learning Researcher", "organization": "National Center of Artificial Intelligence (NCAI), UET Lahore", "duration": "Jun 2026 — Oct 2026", "location": "Lahore, Pakistan", "type": "Research", "points": ["Studied LLM hallucination, reliability and AI security through literature review, experiments and evaluation.", "Researched methods for detecting and mitigating hallucinations in LLM-based applications.", "Researched semi-supervised melanoma nuclei segmentation on H&E-stained histopathology images to reduce reliance on labelled data.", "Analysed datasets and literature to select benchmarks and set up the experimental pipeline."]}];
 
 export const certifications: Certification[] = [
-  {
-    title: "Independent Research Paper — MedInsight (Retrieval-Augmented Medical VLMs)",
-    issuer: "Zenodo",
-    date: "2026",
-    credentialUrl: "https://zenodo.org/records/21670123",
-  },
-  {
-    title: "Independent Research Paper — AI-Based Depression Detection",
-    issuer: "Zenodo",
-    date: "2025",
-    credentialUrl: "https://zenodo.org/records/21265208",
-  },
   {
     title: "Securing AI Agents with NeMo Guardrails",
     issuer: "NVIDIA Learning",
@@ -769,12 +712,6 @@ export const certifications: Certification[] = [
     title: "Introduction to Generative AI and Agents",
     issuer: "Microsoft Learn",
     date: "Jul 2026",
-  },
-  {
-    title: "6 Independent Full-Stack & AI Projects Shipped",
-    issuer: "GitHub",
-    date: "2023 — Present",
-    credentialUrl: "https://github.com/Maryam024",
   },
 ];
 
@@ -830,9 +767,10 @@ export const researchPapers: ResearchPaper[] = [
     slug: "medinsight",
     title:
       "MedInsight: Evaluating Retrieval-Augmented Vision-Language Models for Evidence-Grounded Medical Image Understanding",
-    venue: "Independent research · DOI-archived on Zenodo",
+    venue: "Preprint · Zenodo",
     year: "2026",
     featured: false,
+    status: "Preprint",
     tagline:
       "Does giving a medical vision-language model retrieved similar-case evidence actually make it more accurate — or does it just look like it should?",
     abstract:
@@ -881,8 +819,9 @@ export const researchPapers: ResearchPaper[] = [
   {
     slug: "depression-detection-lstm",
     title: "AI-Based Depression Detection from Social Media Using LSTM Networks",
-    venue: "Independent research · DOI-archived on Zenodo",
+    venue: "Preprint · Zenodo",
     year: "2024 – 2025",
+    status: "Preprint",
     tagline: "Sequence models vs. bag-of-words for spotting depression indicators in social text",
     abstract:
       "This research investigates whether Long Short-Term Memory (LSTM) networks can pick up linguistic and behavioral indicators of depression in social media text more reliably than simple bag-of-words baselines. NLP preprocessing (tokenization, cleaning, stopword removal, embedding generation) feeds a sequence model trained to classify posts as depression-indicative or not, with class-imbalance handling and standard classification metrics.",
@@ -908,6 +847,7 @@ export const researchPapers: ResearchPaper[] = [
 ];
 
 export const blogPosts: BlogPost[] = [
+  {"slug": "building-safesight", "title": "Building SafeSight: what works today and what is still research", "excerpt": "A privacy-preserving care monitoring prototype: its pipeline, its limits and the next question.", "date": "2026-12-25", "readTime": "2 min read", "tags": ["Computer Vision", "Healthcare AI", "Project notes"], "cover": "/images/blog/pose.jpg", "content": [{"type": "p", "text": "Care monitoring has a tension at its centre: caregivers need to know when something is wrong, while residents deserve not to be watched more than necessary. SafeSight, my final year project, is an attempt to work within that tension."}, {"type": "h2", "text": "The current pipeline"}, {"type": "steps", "items": ["A Python worker processes the camera feed.", "Posture is classified and rules flag suspected falls.", "A Django API records events.", "A Next.js dashboard and Telegram or email alerts inform caregivers."]}, {"type": "h2", "text": "Privacy is a design constraint"}, {"type": "p", "text": "The prototype can generate silhouettes instead of showing ordinary video. It also uses face recognition to identify residents, which is sensitive in its own right, so a silhouette alone does not settle the privacy question."}, {"type": "h2", "text": "What comes next"}, {"type": "p", "text": "Fixed rules treat everyone the same. The next step is to learn a personal routine, so that unusual inactivity or changes in movement can be judged against that person's own behaviour."}, {"type": "callout", "title": "Current limitations", "items": ["Single camera and single resident", "Thresholds need validation", "No real-world evaluation yet"]}]},
   {
     slug: "melanoma-histopathology-semi-supervised-learning",
     title: "The Labeling Problem in Skin Cancer: Rethinking Melanoma Detection with Semi-Supervised Learning",
@@ -917,7 +857,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "11 min read",
     tags: ["Medical AI", "Computer Vision", "Histopathology", "Semi-Supervised Learning"],
     cover:
-      "https://upload.wikimedia.org/wikipedia/commons/c/cf/Photograph_of_lentigo_maligna_melanoma.jpg",
+      "/images/blog/medical.jpg",
     content: [
       {
         type: "p",
@@ -1041,7 +981,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-06-18",
     readTime: "8 min read",
     tags: ["AI Agents", "LLMs", "RAG"],
-    cover: "/images/blog/ai-agents-cover.jpg",
+    cover: "/images/blog/network.jpg",
     content: [
       {
         type: "p",
@@ -1117,7 +1057,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-05-02",
     readTime: "7 min read",
     tags: ["Explainable AI", "ML Ethics", "AI Safety"],
-    cover: "/images/blog/explainable-ai-cover.jpg",
+    cover: "/images/blog/flow.jpg",
     content: [
       {
         type: "p",

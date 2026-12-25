@@ -20,7 +20,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Research",
   description:
-    "Current research on semi-supervised melanoma detection at NCAI, plus two DOI-archived papers: MedInsight, a controlled study of retrieval-augmented vision-language models on medical VQA, and an LSTM-based depression-detection study.",
+    "Semi-supervised melanoma research from NCAI, plus two DOI-archived preprints: MedInsight, a controlled study of retrieval-augmented vision-language models on medical VQA, and an LSTM-based depression-detection study.",
 };
 
 export default function ResearchPage() {
@@ -32,10 +32,10 @@ export default function ResearchPage() {
     <>
       <PageHeader
         kicker="Research"
-        title={isOngoing ? "Current research, plus two DOI-archived papers" : "Two DOI-archived papers, with a real control group"}
+        title={isOngoing ? "Melanoma research and two preprints" : "Two DOI-archived papers, with a real control group"}
         description={
           isOngoing
-            ? "The featured project is active right now — methodology and scope are locked in, results are not, and that's stated plainly below."
+            ? "The melanoma manuscript is still in preparation. Results and limitations are stated below."
             : "The featured study tests a real question with a proper baseline and significance testing, not one flattering number."
         }
       />
@@ -218,6 +218,7 @@ export default function ResearchPage() {
             <div className="mt-12 grid gap-6 md:grid-cols-2">
               {rest.map((paper, i) => (
                 <Reveal key={paper.slug} delay={i * 0.06}>
+                  <span id={paper.slug} className="block scroll-mt-28" />
                   <div className="flex h-full flex-col rounded-2xl border border-line bg-fg/[0.03] p-7">
                     <div className="flex flex-wrap items-center gap-2">
                       <Badge>{paper.year}</Badge>

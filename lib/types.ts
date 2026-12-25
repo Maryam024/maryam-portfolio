@@ -1,4 +1,5 @@
 export type SkillCategory =
+  | "Healthcare RCM"
   | "AI & Machine Learning"
   | "Full Stack"
   | "Mobile"
@@ -24,7 +25,7 @@ export interface Project {
   description: string;
   year: string;
   role: string;
-  status: "Flagship" | "Shipped" | "Research";
+  status: "Flagship" | "Shipped" | "Research" | "In Progress";
   cover: string;
   images: ProjectImage[];
   tech: string[];
@@ -100,7 +101,7 @@ export interface ResearchPaper {
   venue: string;
   year: string;
   featured?: boolean;
-  status?: "Published" | "In Progress";
+  status?: "Published" | "In Progress" | "Preprint";
   tagline: string;
   abstract: string;
   contributions: string[];
